@@ -1,0 +1,25 @@
+{
+  "name": "pdf-whiteout-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js CLI to audit PDFs for unsafe white-out cover rectangles over selectable text, multi-%%EOF incremental revision history, annotations, and XMP metadata leaks locally.",
+  "bin": {
+    "pdf-whiteout-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test cli.test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "whiteout",
+    "redaction",
+    "privacy",
+    "security",
+    "audit",
+    "cli",
+    "nodejs"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/white-out-pdf"
+}
